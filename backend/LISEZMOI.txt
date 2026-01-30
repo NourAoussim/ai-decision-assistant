@@ -1,0 +1,37 @@
+DÉMARRER LE BACKEND (API)
+=========================
+
+Il faut Python 3.11 ou 3.12 (pas 3.14 : numpy/pandas ne s'installent pas encore).
+
+Étape 1 – Installer Python 3.12 (si besoin)
+------------------------------------------
+• Télécharger : https://www.python.org/downloads/release/python-3120/
+• Choisir "Windows installer (64-bit)"
+• À l'installation : cocher "Add Python to PATH"
+• Vérifier : ouvrir un NOUVEAU PowerShell et taper : py -3.12 --version
+
+Étape 2 – Créer l'environnement virtuel
+----------------------------------------
+Dans PowerShell, depuis ce dossier (backend) :
+
+   py -3.12 -m venv venv
+
+(Si tu as seulement Python 3.11 : py -3.11 -m venv venv)
+
+Étape 3 – Activer le venv
+-------------------------
+   .\venv\Scripts\Activate.ps1
+
+Si erreur "exécution de scripts désactivée" :
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+puis réessayer Activate.ps1.
+
+Étape 4 – Installer les dépendances
+-----------------------------------
+   pip install -r requirements.txt
+
+Étape 5 – Lancer le serveur
+----------------------------
+   python -m uvicorn main:app --host 127.0.0.1 --port 8000
+
+Laisser cette fenêtre ouverte. L’app frontend (http://localhost:3000) pourra alors envoyer les fichiers.

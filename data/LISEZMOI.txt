@@ -1,0 +1,16 @@
+Fichiers exemple pour l'AI Decision Assistant
+==============================================
+
+À charger dans l'app (onglet "Choisir un fichier") :
+
+1) ventes_demo.csv
+   - Ventes par date, région, produit (tendance à la baisse).
+   - Idéal pour : "Pourquoi les ventes chutent", "Où agir en priorité", Anomalies, SHAP.
+
+2) utilisateurs_demo.csv
+   - Utilisateurs : âge, sessions, durée, churn (0/1).
+   - Idéal pour : "Churn utilisateurs", Anomalies, SHAP/LIME avec colonne cible "churn".
+
+Emplacement : ce dossier s'appelle "data".
+Chemin complet : ai-decision-assistant\data\ventes_demo.csv
+                  ai-decision-assistant\data\utilisateurs_demo.csv

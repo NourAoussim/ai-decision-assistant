@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build / env
+.env
+.env.local
+dist/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend (ne pas versionner le venv ni les uploads)
+backend/venv/
+**/ai_decision_uploads/
